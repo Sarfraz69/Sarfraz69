@@ -1,14 +1,6 @@
-<img src="./banner-3d.webp" alt="Muhammad Sarfraz banner" width="100%">
-<div align="center">
-  <img src="github-banner.png" width="100%">
-</div>
 <div align="center">
 
-# Muhammad Sarfraz
-
-### Remote Sensing Analyst | GIS | GeoAI | Earth Observation
-
-**Building satellite-based tools for agriculture, water and environmental monitoring.**
+<img src="./banner-3d.webp" alt="Muhammad Sarfraz, Remote Sensing Analyst" width="100%">
 
 [![View Portfolio](https://img.shields.io/badge/View-Portfolio-2E7D32?style=for-the-badge)](https://portfolio-eta-umber-fe245hkjnr.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/View-LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammad-sarfraz-218599351)
@@ -81,8 +73,12 @@ Web dashboard built with Three.js and Leaflet, with AI-generated conflict zone s
 
 Earth Observation | Precision Agriculture | Hydrology | Climate Change | SAR Applications | GeoAI
 
+---
+
 <div align="center">
 
 **Open to research collaboration and geospatial projects.**
+
+<sub>Earth imagery: NASA</sub>
 
 </div>
