@@ -1,3 +1,4 @@
+<img src="./banner-3d.webp" alt="Muhammad Sarfraz banner" width="100%">
 <div align="center">
   <img src="github-banner.png" width="100%">
 </div>
